@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coreline Studio — Creator Cinema Publisher</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0d12;
+      --card: #131722;
+      --border: #252c3d;
+      --text: #eef1f7;
+      --muted: #98a2b8;
+      --accent: #e62e3d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 48px 24px 64px; }
+    header { display: flex; align-items: center; gap: 18px; margin-bottom: 32px; }
+    header img { width: 64px; height: 64px; border-radius: 14px; border: 1px solid var(--border); }
+    h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); margin: 4px 0 0; font-size: 15px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 { margin: 0 0 10px; font-size: 18px; }
+    ul { padding-left: 20px; margin: 10px 0 0; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    a.btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: #1a2030;
+    }
+    a.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    footer { margin-top: 36px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--border); padding-top: 18px; }
+    footer a { color: #c7d0e2; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="icon.png" alt="Coreline Studio logo" />
+      <div>
+        <h1>Coreline Studio Publisher</h1>
+        <p class="sub">Original Vertical Survival-Horror Short Film Mastering &amp; Creator Publishing Tool</p>
+      </div>
+    </header>
+
+    <div class="card">
+      <h2>What Coreline Studio Publisher Does</h2>
+      <p>
+        Coreline Studio Publisher is a dedicated creator publishing studio built for Coreline Studio's
+        original short-form cinema productions. After mastering 1080&times;1920 HD vertical films with
+        cinema audio and transparent AI-assisted media labeling, creators authenticate via TikTok Login Kit,
+        preview their video, configure privacy, interaction, commercial disclosure, and AI-generated content
+        controls, and publish directly to their connected TikTok account.
+      </p>
+      <ul>
+        <li><strong>Official TikTok Login Kit OAuth 2.0 (PKCE):</strong> Creators explicitly authorize access to their own TikTok account.</li>
+        <li><strong>Full Creator Control Before Posting:</strong> Live creator profile verification, manual privacy selection (no defaults), comment/duet/stitch toggles, commercial disclosure options, and AI-generated content labeling.</li>
+        <li><strong>Zero Third-Party Watermarks:</strong> Clean original video masters only — never adds app branding or promotional watermarks.</li>
+      </ul>
+      <div class="links">
+        <a class="btn primary" href="terms.html">Terms of Service</a>
+        <a class="btn" href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Contact &amp; Support</h2>
+      <p style="margin: 0; color: var(--muted);">
+        Operated by Coreline Studio (<code>@corelinestudios</code>). For support, privacy requests, or
+        account data deletion inquiries, contact: <a href="mailto:corelinestudios.contact@gmail.com" style="color: #fff;">corelinestudios.contact@gmail.com</a>
+      </p>
+    </div>
+
+    <footer>
+      &copy; 2026 Coreline Studio. All rights reserved. &middot;
+      <a href="terms.html">Terms of Service</a> &middot;
+      <a href="privacy.html">Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
